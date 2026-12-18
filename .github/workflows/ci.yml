@@ -1,0 +1,16 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests, demo and chart
+        run: |
+          go vet ./...
+          go test ./... -count=1
+          chmod +x bin/ara1916
+          ./bin/ara1916 demo
+          ./bin/ara1916 stock exemplo/caldo.json
+          ./bin/ara1916 grafico /tmp/ara1916-grafico.svg
+          diff assets/grafico.svg /tmp/ara1916-grafico.svg
