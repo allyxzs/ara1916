@@ -1,0 +1,29 @@
+{
+  "bones_g": 900,
+  "veg_g": 500,
+  "water_l": 3.5,
+  "simmer_h": 5,
+  "salt_pct": 0.8,
+  "leftovers": [
+    {
+      "name": "onion skins and tops",
+      "g": 120,
+      "kind": "veg"
+    },
+    {
+      "name": "parsley stems",
+      "g": 40,
+      "kind": "herb"
+    },
+    {
+      "name": "leftover rice",
+      "g": 200,
+      "kind": "grain"
+    },
+    {
+      "name": "roast chicken scraps",
+      "g": 300,
+      "kind": "protein"
+    }
+  ]
+}
